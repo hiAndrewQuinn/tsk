@@ -1,3 +1,7 @@
+**`tsk` is deprecated! Please go to [taskusanakirja.com](https://taskusanakirja.com/) to try the new, much faster, much smaller version free in your browser instantly!**
+
+I am leaving this v1 of `tsk` up because it had niche features the new version does not have, but you should not expect it to be maintained anymore.
+
 # tsk - Taskusanakirja
 
 A tiny, fast, and portable Finnish-English dictionary that searches as you type.
